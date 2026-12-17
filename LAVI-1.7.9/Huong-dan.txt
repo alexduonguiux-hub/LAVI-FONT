@@ -52,6 +52,8 @@ Lòng O thu chiều cao (17/12): lòng O thu ngắn dọc theo trục nghiêng c
 
 Nét dày O giảm (17/12): lòng O nới ngang vuông góc trục nghiêng (+5/+5/+8 mỗi bên) và thu cao thêm 6/6/8, giữ góc; nét dày O 95/113/145 -> 92/108/137 (ngang C 97/110/132, D 88/108/138), nét mỏng 48/56/72. Áp O, Q, O có dấu, O trong chữ ghép.
 
+Nét xéo dày v x y (17/12): đưa về bằng nét xéo k, 77/92/108 (trước v,y 82/99/112-114; x 89/108/130). Hai mép dời vào đều mỗi bên, giữ serif và đuôi; áp cả ý ỳ ỷ ỹ ỵ ŷ ÿ.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
