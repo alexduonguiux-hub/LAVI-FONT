@@ -74,6 +74,10 @@ Số 0 theo O Figma:
 - Nét khớp O: trên/dưới 72/81/95, hai bên 75/101/134 (Light/Regular/Bold). Tay nắm thẳng hàng.
 - Kerning T0, f0 nới +1 để giữ khe ≥ 26.
 
+Số 0 kéo dài 2 đỉnh lòng + chân K như Bold:
+- Lòng số 0 cao hơn (chỉ kéo 2 đỉnh, bề ngang giữ): nét mỏng nhất bằng O ở cả 5 weight (36/43/45/47/49).
+- K, Ķ và 7 chữ ghép có K: ở Light/Regular, chân xéo dời sang trái (giữ góc và độ dày) để mép trong chạm thẳng vào thân như Bold, bỏ đoạn vát. Advance giảm theo (K Light 419→399, Regular 442→430).
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
