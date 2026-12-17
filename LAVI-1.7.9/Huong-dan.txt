@@ -59,6 +59,12 @@ Nét xéo dày v x y (17/12): đưa về bằng nét xéo k, 77/92/108 (trước
   Chữ thường 70/92/114 (thân 70/92/117): k v x y z w (Light 77 -> 70, Bold 108 -> 114).
   Nét mỏng đã đồng đều: hoa 40/49/63, thường 36/44/57. Áp cả chữ có dấu và 60+ chữ ghép (MA, NN, LAVI, AK...). Kern fW +1.
 
+O dựng lại theo vector Figma (17/12, Đìzai Serif – WIP, Frame 8):
+  Vòng ngoài: ellipse 116×263 với tay nắm ngang đỉnh/đáy 0,726 (đầu tù hơn ellipse chuẩn 0,552), co theo khung O hiện tại của từng weight.
+  Lòng: 62×219, xoay 8,13°, đặt giữa; tay nắm bất đối xứng (đỉnh phồng phải, đáy phồng trái). Light dùng nguyên hình Figma (khớp 99,6% pixel);
+  Regular/Bold giữ chiều cao lòng, góc và đường cong, bề ngang lòng ×0,805 / ×0,65 để hai bên thân giữ 101 / 133.
+  Áp O + 22 O có dấu (cả vòng ngoài), Q và O nhỏ trong LO/RO… (chỉ lòng). Số 0 giữ lòng đứng.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
