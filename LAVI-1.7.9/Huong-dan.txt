@@ -78,6 +78,12 @@ Số 0 kéo dài 2 đỉnh lòng + chân K như Bold:
 - Lòng số 0 cao hơn (chỉ kéo 2 đỉnh, bề ngang giữ): nét mỏng nhất bằng O ở cả 5 weight (36/43/45/47/49).
 - K, Ķ và 7 chữ ghép có K: ở Light/Regular, chân xéo dời sang trái (giữ góc và độ dày) để mép trong chạm thẳng vào thân như Bold, bỏ đoạn vát. Advance giảm theo (K Light 419→399, Regular 442→430).
 
+Khoảng cách bên trong cụm ghép = khi gõ rời:
+- Trước đây phần sau của cụm đứng cố định nên khe trong cụm hẹp dần khi đậm lên (Light thoáng hơn gõ rời 10–20, Bold sát hơn 10–38).
+- Nay phần sau được dời theo từng weight để khoảng trắng bằng cặp gõ rời tương ứng (L→I, R→P): LE LI LO LU, RE RI RO, REA…, THREA(D), RIAL, RIEL, AREA, UREAL/UREAU, kể cả bản có dấu. Chân L / đuôi R kéo dài theo cùng lượng. Lệch còn lại ≤ 4.
+- Serif trên của L và phần sau giữ khe tối thiểu 26 (bản cũ LU Bold chạm nhau, LE Bold 17). Vì sàn này, LE và LU ở Light/Regular còn thoáng hơn gõ rời 8–13.
+- Không đổi: LA/RA (đo theo nét xéo không đáng tin), LAVI (dáng logo đã chốt), các cụm LEA (Regular/Bold dính liền).
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
