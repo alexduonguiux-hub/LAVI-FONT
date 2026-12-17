@@ -33,6 +33,8 @@ Số 5, 7, 2 – đồng bộ serif thanh ngang: chiều cao móc giảm còn 85
 
 Số 2 – chân nối bằng số 7: thanh chân dưới mỏng lại bằng thanh ngang số 7 (Light 42 / Regular 44 / Bold 46, trước là 46/48/50); đoạn lài bắt đầu cách chỗ nối một quãng để độ dày tăng giống số 7 (trong 80 đơn vị đầu lệch ≤ 1–3). Móc giữ nguyên hình chung với 5, 7.
 
+Số 2 – sửa chỗ gãy ở chân nối: bỏ đoạn thanh phẳng trước đường lài (chỗ chuyển phẳng→cong bị gãy), đường cong chạy liền từ góc nối như 5, 7; thanh vẫn dày bằng số 7. Độ dày trong 60 đơn vị đầu lệch số 7 ≤ 2.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
