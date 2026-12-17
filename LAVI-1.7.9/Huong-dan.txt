@@ -41,6 +41,8 @@ Số 2 – sửa lại góc chân: giữ mép ngoài (góc trái chân) ở ch�
 
 Thanh ngang A = thanh ngang H: A và A có dấu trước dày 53/57/60 (H là 45/49/53), A trong các cụm ghép lại mỏng 43/46/49. Đưa tất cả 92 glyph có thanh ngang A về đúng 45/49/53, mỏng/dày đều hai phía để giữ tâm thanh. Italic-thu dựng lại theo bản này.
 
+O và D mỏng lại theo chuẩn chung: mở rộng lòng (giữ viền ngoài và lòng xéo của O). O nét dày 98/120/151 → 93/112/144 (H 85/104/134), nét mỏng 48/60/72 → 40/47/56 (G 42/48/54). D bụng phải 95/118/151 → 90/110/142. Áp cho O, Q, 21 O có dấu, O nhỏ trong LO LÔ LƠ RO RÔ RƠ; D, Ď, Đ, Ð và D trong 10 cụm ghép (AD HD LEAD LAD MAD MD READ SAD THREAD UD). Viền ngoài không đổi nên kerning giữ nguyên.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
