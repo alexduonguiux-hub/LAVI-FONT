@@ -54,6 +54,11 @@ Nét dày O giảm (17/12): lòng O nới ngang vuông góc trục nghiêng (+5/
 
 Nét xéo dày v x y (17/12): đưa về bằng nét xéo k, 77/92/108 (trước v,y 82/99/112-114; x 89/108/130). Hai mép dời vào đều mỗi bên, giữ serif và đuôi; áp cả ý ỳ ỷ ỹ ỵ ŷ ÿ.
 
+Đồng bộ nét xéo dày theo thân (17/12): nét xéo dày = ~0,97–1,0 thân đứng, cùng tỉ lệ mọi weight.
+  Chữ hoa 76/98/124 (thân 75/98/130): K 93/108/131, M 91/105/119, N 90/102/125, V 87/104/130, W 80-87/95/110-119, X 88/109/139, Y -/94/118 -> đưa về chuẩn; A, Z đã đúng.
+  Chữ thường 70/92/114 (thân 70/92/117): k v x y z w (Light 77 -> 70, Bold 108 -> 114).
+  Nét mỏng đã đồng đều: hoa 40/49/63, thường 36/44/57. Áp cả chữ có dấu và 60+ chữ ghép (MA, NN, LAVI, AK...). Kern fW +1.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
