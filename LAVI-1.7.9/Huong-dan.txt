@@ -65,6 +65,10 @@ O dựng lại theo vector Figma (17/12, Đìzai Serif – WIP, Frame 8):
   Regular/Bold giữ chiều cao lòng, góc và đường cong, bề ngang lòng ×0,805 / ×0,65 để hai bên thân giữ 101 / 133.
   Áp O + 22 O có dấu (cả vòng ngoài), Q và O nhỏ trong LO/RO… (chỉ lòng). Số 0 giữ lòng đứng.
 
+Q theo Figma + tay nắm lòng O thẳng hàng:
+- Q dùng vòng ngoài O mới (Figma) + lòng Figma; đuôi giữ nguyên, là contour riêng chồng vào đáy.
+- Mọi điểm trơn trên lòng O (O, các O có dấu, Q, O nhỏ trong cụm ghép) có hai tay nắm thẳng hàng: lệch ≤ 0,15° ở cả 5 weight (trước tới 1,4° do làm tròn).
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
