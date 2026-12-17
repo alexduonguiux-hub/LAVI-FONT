@@ -31,6 +31,8 @@ Số 5, 7 – chân lài kiểu L: mặt dưới thanh ngang trên không còn �
 
 Số 5, 7, 2 – đồng bộ serif thanh ngang: chiều cao móc giảm còn 85% và bằng nhau ở cả ba số trong mỗi weight (Light 195 / Regular 193 / Bold 192). Phần đầu móc giống hệt nhau ở 5, 7, 2; đoạn lài kiểu chân L nối từ góc gấp sắc ở thân vào móc, thanh dài ngắn khác nhau thì đoạn lài dài ngắn theo. Số 2 nay cũng có chân lài như 5, 7. Mực Regular: 5 111, 7 86, 2 114. Kerning thêm để giữ khe mực ≥ 26: g7 v7 w7 x7 y7 (và ý ỳ ỹ ỵ ư ứ ừ ử ữ ự + 7), P7 f7 z7 97, 2S 23 d2 đ2.
 
+Số 2 – chân nối bằng số 7: thanh chân dưới mỏng lại bằng thanh ngang số 7 (Light 42 / Regular 44 / Bold 46, trước là 46/48/50); đoạn lài bắt đầu cách chỗ nối một quãng để độ dày tăng giống số 7 (trong 80 đơn vị đầu lệch ≤ 1–3). Móc giữ nguyên hình chung với 5, 7.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
