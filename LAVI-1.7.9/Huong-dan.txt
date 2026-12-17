@@ -47,6 +47,9 @@ O – nét mỏng dày lại một chút (bản trước mỏng quá): nét mỏ
 
 Số 0 – lòng đứng, bỏ chấm: viền ngoài của O, lòng O được dựng lại cho đứng thẳng (bỏ độ xéo), nét trên/dưới bằng thanh H (46/50/56), hai bên 80/100/134. Khoảng hai bên giữ như số 0 cũ (22/17/17). Kerning thêm T0 +1, f0 +1.
 
+Thanh giữa E/F rút ngắn (17/12): thanh giữa = 0,88 chiều dài tay trên, áp cho E, É Ê… Ẹ Ệ, F, Æ, ℉ và 66 chữ ghép có E/F (AE AF HE HF MF SAE SAF MAE MAF THE LE RE LEA REA THREA THREAD RIEL RAF…), đủ mọi weight.
+Lòng O thu chiều cao (17/12): lòng O thu ngắn dọc theo trục nghiêng của chính nó (giữ nguyên góc xoay ~11°), Light 14 / Regular 20 / Bold 20 đơn vị; nét mỏng O 44/50/62 -> 48/56/69. Áp cho O, Ó Ò… Q và mọi O trong chữ ghép.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
