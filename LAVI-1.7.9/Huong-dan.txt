@@ -27,6 +27,8 @@ Cài một trong hai dạng để tránh trùng tên trong ứng dụng. Bản t
 
 - Số 4 rộng thêm 24 đơn vị (nét xéo dời trái, lòng tam giác rộng hơn, giữ độ dày nét).
 
+Số 5, 7 – chân lài kiểu L: mặt dưới thanh ngang trên không còn đoạn phẳng, đường cong móc chạy liền từ góc gấp ở thân (góc gấp giữ sắc, không bo) ra tới đầu móc, theo đúng tỉ lệ đường cong chân L. Mực 7 Regular 83→90 (trước khi đổi serif là 91), 5 108→113; Light/Bold tăng tương ứng. Thêm kerning 97 +1 để giữ khe mực ≥ 26.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
