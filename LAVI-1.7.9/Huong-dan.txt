@@ -20,6 +20,11 @@ Cài một trong hai dạng để tránh trùng tên trong ứng dụng. Bản t
 - Số 3: đầu trái thanh giữa có serif loe giống thanh giữa chữ E.
 - Số 4: đuôi thanh ngang kéo dài thành móc xuống giống móc số 7; số 4 rộng thêm khoảng 35 đơn vị.
 
+- Thanh ngang trên số 7, số 5 và thanh đáy số 2 làm giống thanh ngang chữ L/E: nét mảnh (bằng tay E), đầu có móc serif cong như E/L. Thay cho móc kiểu cũ của 5, 7.
+- Số 4: móc cuối thanh ngang hướng lên, dựng theo móc đáy E/L.
+- Số 2 Bold: mối nối chân mảnh lại do thanh đáy mỏng hơn.
+- Kerning nới thêm: 2J, 4Đ, 5t, 57; số 4 rộng thêm 4 đơn vị để móc không sát chữ tròn phía sau.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
