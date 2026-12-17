@@ -35,6 +35,8 @@ Số 2 – chân nối bằng số 7: thanh chân dưới mỏng lại bằng th
 
 Số 2 – sửa chỗ gãy ở chân nối: bỏ đoạn thanh phẳng trước đường lài (chỗ chuyển phẳng→cong bị gãy), đường cong chạy liền từ góc nối như 5, 7; thanh vẫn dày bằng số 7. Độ dày trong 60 đơn vị đầu lệch số 7 ≤ 2.
 
+Số 2 – góc chân khớp góc số 7: mép trái chân chéo số 2 dựng lại theo góc nét chéo gặp thanh trên số 7 (xoay 180°, cùng weight): đoạn đứng ngắn ở góc bằng số 7 (31/32/32), khoảng vươn từ chỗ nối bằng số 7 (36/51/73), mép chạy song song mép trong nên nét chéo thon dần vào góc. Độ dày nét chéo trong 130 đơn vị đầu lệch số 7 ≤ 4. Mực 2: 91→85 / 113→106 / 145→135.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
