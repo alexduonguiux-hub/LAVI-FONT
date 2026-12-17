@@ -39,6 +39,8 @@ Số 2 – góc chân khớp góc số 7: mép trái chân chéo số 2 dựng l
 
 Số 2 – sửa lại góc chân: giữ mép ngoài (góc trái chân) ở chỗ cũ cho số 2 đứng cân, thay vào đó dời nét trong ra trái để khoảng từ chỗ nối tới góc bằng số 7 (36/51/73), đoạn đứng ở góc bằng số 7. Hai mép nét chéo dựng lại thành đường cong liền (không gãy), nối êm vào phần nét chéo phía trên. Mực 2: 91→87 / 113→109 / 145→139.
 
+Thanh ngang A = thanh ngang H: A và A có dấu trước dày 53/57/60 (H là 45/49/53), A trong các cụm ghép lại mỏng 43/46/49. Đưa tất cả 92 glyph có thanh ngang A về đúng 45/49/53, mỏng/dày đều hai phía để giữ tâm thanh. Italic-thu dựng lại theo bản này.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
