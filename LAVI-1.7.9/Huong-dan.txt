@@ -103,6 +103,8 @@ Bụng a theo Figma (Đìzai Serif - WIP, Frame 74): mép ngoài và lòng bụn
 
 Bụng a: dời cả mép ngoài lẫn lòng bụng lên (Light +2, Regular +1,5, Bold +2) để đáy ngoài a bằng đáy o: −11 / −13 / −14. Điểm nối với râu trên giữ nguyên.
 
+Bụng chữ a (22 chữ a): dựng lại theo vector Figma mới (bụng ngoài 3 đoạn, lòng 3 đoạn). Regular lệch vector tối đa 0,94 đơn vị, trung bình 0,3–0,5 (mức làm tròn); Light/Bold dời theo chênh lệch weight cũ, đáy ngoài cách đáy o như Regular.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
