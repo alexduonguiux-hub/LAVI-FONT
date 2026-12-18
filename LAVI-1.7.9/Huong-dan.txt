@@ -116,6 +116,12 @@ Thêm ExtraLight (200) và đợt QA theo độ đậm (18/12):
 - T-BAR: thanh ngang chữ hoa ở Light/ExtraLight mỏng theo tỉ lệ nét mảnh (H: ExtraLight 27,5 / Light 37,5 / Regular 49,5), không còn dày hơn nét mảnh.
 - R-AMP: bụng dưới & và tay phải là một nét đi sau nét chéo. R-AMP2: mép ngoài tay phải & là một đường chữ S trơn, độ cong giảm dần về điểm uốn, tay không mỏng đi. R-AMP3: mỗi mép của nét đó đi thẳng qua nét chéo (gãy dưới nét chéo ở Bold 23° → 0°), đuôi bụng và tay đọc thành một nét liền.
 
+Bụng a, chữ C và khoảng cách chữ thường (18/12):
+- T-ABOWL: phần dày bên trái bụng a = bụng a Regular × tỉ lệ o của weight đó (Light 86 → 83, ExtraLight 63 → 60); nét mảnh giữ nguyên. Áp cho a và 21 dạng a có dấu.
+- C-TOP: phần trên C (đầu nét, vòm trên, nét trái) dựng lại từ đúng hình G, co ngang 0,97 để đầu nét đứng chỗ cũ; hết chỗ võng ở mép trên; nét trái C 76/97/128 (G 77/100/132) ở Light/Regular/Bold. Áp cho C, Ç, Ĉ, Ċ, Č, ₡.
+- S-STEM: bên có nét thân của chữ thường khép 6 đơn vị (trái b h i k l m n p r u; phải a d h i l m n q u), kể cả dạng có dấu, SS01, ı, đ và các cụm fi fl fh; ł, ŀ (phải), ħ (trái) giữ nguyên; dấu không vượt khỏi bề rộng chữ (ì, ĺ khép ít hơn). Lý do: chữ tròn của LAVI xếp khít hơn hẳn các font tham chiếu nên các cặp hai nét thân (ab, al, nb…) trông thưa.
+- K-FLOOR: 84 cặp có chỗ gần nhất nằm ở dấu, phần đầu cao, móc f hay phần dưới đường cơ sở (íb, fì, fb, fh, ľľ, Vì, ấV…) được thêm kerning dương để giữ khe mực cũ.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
