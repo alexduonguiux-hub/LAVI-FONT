@@ -95,6 +95,8 @@ R ghép khít hơn + cụm RU:
 - Thêm RU (dlig) + 11 bản có dấu (RÚ RÙ RỦ RŨ RỤ RƯ RỨ RỪ RỬ RỮ RỰ): đuôi R chạy dưới chữ U nâng cao (lấy từ LU). Kerning: trái theo R, phải theo U.
 - Lưu ý: R + U giờ luôn ghép khi bật dlig (TRUNG → T + RU).
 
+Cụm LEA (LEA, LEAB, LEAD, LEAK, LEAL, LEAP, LEAR, LEARS, LEAU, ALEA, SALEA): serif đỉnh của E gần chạm L (cách 1–4 đơn vị). Đã dời E và phần chữ phía sau sang phải để khe serif L | E bằng cặp LE ghép: 27 (Light, Regular) / 28 (Bold). Light +23–24, Regular +33, Bold +46; bề rộng cụm tăng theo.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
