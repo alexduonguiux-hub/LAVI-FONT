@@ -122,6 +122,9 @@ Bụng a, chữ C và khoảng cách chữ thường (18/12):
 - S-STEM: bên có nét thân của chữ thường khép 6 đơn vị (trái b h i k l m n p r u; phải a d h i l m n q u), kể cả dạng có dấu, SS01, ı, đ và các cụm fi fl fh; ł, ŀ (phải), ħ (trái) giữ nguyên; dấu không vượt khỏi bề rộng chữ (ì, ĺ khép ít hơn). Lý do: chữ tròn của LAVI xếp khít hơn hẳn các font tham chiếu nên các cặp hai nét thân (ab, al, nb…) trông thưa.
 - K-FLOOR: 84 cặp có chỗ gần nhất nằm ở dấu, phần đầu cao, móc f hay phần dưới đường cơ sở (íb, fì, fb, fh, ľľ, Vì, ấV…) được thêm kerning dương để giữ khe mực cũ.
 
+- R-FLAG: cờ r (tay từ chỗ mảnh ra tới nhát cắt) ở Light dày bằng cờ Regular × 0,795 (tỉ lệ thân r Light/Regular), ExtraLight theo đó; trước đây cờ gần như giữ nguyên cỡ ở mọi weight nên r Light/ExtraLight nặng hơn các chữ khác. Đáy nhát cắt Light nâng 329 → 353. Áp cho r, ŕ, ŗ, ř.
+- LO-O: mọi cụm L/R + O (LÓ LÒ LỎ LÕ LỌ LỐ… RÓ RỌ RỐ…) dùng đúng lòng O của LO / RO (nét bằng O đứng riêng: Light 75); trước đây các dạng có dấu dùng một lòng khác, dày hơn (87).
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
