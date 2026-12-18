@@ -101,6 +101,8 @@ Chữ a (và 21 chữ a có dấu): vẽ lại bụng và râu trên với ít �
 
 Bụng a theo Figma (Đìzai Serif - WIP, Frame 74): mép ngoài và lòng bụng dựng đúng vector Figma (mỗi bên 3 nút cubic), đổi sang đường cong bậc hai của TrueType với sai số ≤ 1 đơn vị. Mép ngoài rời râu trên tại điểm phải nhất của lòng râu (tiếp tuyến thẳng đứng, như Figma); lòng bụng nối thân ở y 105 (đáy) và 338 (đỉnh) cho Regular. Light/Bold dùng cùng đường Figma, cộng phần chênh độ dày cũ của từng weight. Áp cho a và 21 chữ a có dấu.
 
+Bụng a: dời cả mép ngoài lẫn lòng bụng lên (Light +2, Regular +1,5, Bold +2) để đáy ngoài a bằng đáy o: −11 / −13 / −14. Điểm nối với râu trên giữ nguyên.
+
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
 Font bao gồm chữ hoa và thường tiếng Việt, ASCII in được, Latin-1, Latin Extended-A, dấu câu, tiền tệ, phân số, dấu toán học, mũi tên và hình cơ bản.
