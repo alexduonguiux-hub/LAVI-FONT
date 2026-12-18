@@ -85,10 +85,15 @@ Khoảng cách bên trong cụm ghép = khi gõ rời:
 - Không đổi: LA/RA (đo theo nét xéo không đáng tin), LAVI (dáng logo đã chốt), các cụm LEA (Regular/Bold dính liền).
 
 Cụm ghép HA (dlig):
-- Dựng như LA: thân phải của H có chân L kéo sang đỡ chân nét xéo của chữ A dạng "4" (A lấy từ LA). Một contour cho H + chân, không chồng nét.
+- Dựng như MA (bản sửa): thân phải của H bỏ chân serif, cắt xéo ở chân giống thân phải của M trong MA; chữ A lấy đúng từ MA, đặt cùng vị trí so với thân phải.
 - Có đủ 18 glyph: HA và 17 bản có dấu (HÁ HÀ HẢ HÃ HẠ HĂ HẮ HẰ HẲ HẴ HẶ HÂ HẤ HẦ HẨ HẪ HẬ).
-- Kerning: bên trái theo H, bên phải theo A (bản có dấu theo LA có dấu tương ứng).
+- Kerning: bên trái theo H, bên phải theo A.
 - Lưu ý: chuỗi HAB, HAH… giờ ghép thành HA + B/H thay vì H + AB/AH.
+
+R ghép khít hơn + cụm RU:
+- Khe giữa bụng R và chữ sau trước đây so với P gõ rời (P thoáng vì nửa dưới chỉ có thân). Nay so với mặt tròn: R–E như DE, R–I như DI, R–O như DO, R–U như DU. Áp cho RE RI RO, nhóm REA, THREA(D), RIAL, RIEL, AREA, UREAL/UREAU và bản có dấu. Đuôi R rút ngắn theo cùng lượng.
+- Thêm RU (dlig) + 11 bản có dấu (RÚ RÙ RỦ RŨ RỤ RƯ RỨ RỪ RỬ RỮ RỰ): đuôi R chạy dưới chữ U nâng cao (lấy từ LU). Kerning: trái theo R, phải theo U.
+- Lưu ý: R + U giờ luôn ghép khi bật dlig (TRUNG → T + RU).
 
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
