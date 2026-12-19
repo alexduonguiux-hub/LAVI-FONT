@@ -124,6 +124,11 @@ Bụng a, chữ C và khoảng cách chữ thường (18/12):
 
 - R-FLAG: cờ r (tay từ chỗ mảnh ra tới nhát cắt) ở Light dày bằng cờ Regular × 0,795 (tỉ lệ thân r Light/Regular), ExtraLight theo đó; trước đây cờ gần như giữ nguyên cỡ ở mọi weight nên r Light/ExtraLight nặng hơn các chữ khác. Đáy nhát cắt Light nâng 329 → 353. Áp cho r, ŕ, ŗ, ř.
 - LO-O: mọi cụm L/R + O (LÓ LÒ LỎ LÕ LỌ LỐ… RÓ RỌ RỐ…) dùng đúng lòng O của LO / RO (nét bằng O đứng riêng: Light 75); trước đây các dạng có dấu dùng một lòng khác, dày hơn (87).
+- XL-SB: khoảng trắng hai bên của ExtraLight ngoại suy theo điểm mực ngoài cùng (2×Light − Regular) thay vì theo advance; không bao giờ rộng hơn Light. Trước đây đầu nét giữ vị trí Light (luật đuôi không ngắn lại) mà advance vẫn co lại, nên 227 glyph lòi mực ra ngoài: e c æ œ L M Æ Œ, các cụm LE LEA REAL UREAL… (LE + O chạm nhau).
+- XL-FAIR: đoạn cong nào của ExtraLight bị dồn độ cong (một đoạn quay > 8° và > 1.3 lần so với Light) hoặc phình ra ngoài nhát cắt thì được dựng lại từ đường cong Light, co giãn theo các điểm neo của ExtraLight. Đã sửa đầu thanh giữa F bị gấp mép, chỗ gãy ở đường cong trong của Z, z… (446 glyph; số đoạn lệch giảm từ 813 xuống 84).
+- XL-KJOINT: đoạn thân K nơi tay và chân bám vào ở ExtraLight = Light × 0.716 (19 đơn vị; trước đây chụm còn 3). Áp cho K, Ķ, HK, UK.
+- TH-FLOOR: T hoặc F đứng trước cụm TH (THE THR THU THREAD…) được kern +8 để hai thanh ngang không chạm nhau (ExtraLight trước đây −6).
+- Bộ kiểm ExtraLight mới, chạy sau mỗi lần dựng: khe mực mọi cụm ghép với chữ đứng cạnh (bật dlig), đường cong phình qua nhát cắt, gãy tiếp tuyến, phân bố độ cong so với Light.
 
 Kerning được rà lại: tính kerning cho toàn bộ cụm ghép với các chữ còn lại; thêm kerning cho đ theo d; sửa các cặp bị chạm như f với dấu nháy và nguyên âm có dấu huyền, Q với ) / , ;.
 Trong ứng dụng thiết kế, bật Discretionary Ligatures ở bảng OpenType. Một số ứng dụng chỉ hỗ trợ các liên tự tiêu chuẩn.
